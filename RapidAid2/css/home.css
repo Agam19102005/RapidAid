@@ -1,0 +1,460 @@
+/* ==========================
+   RAPIDAID - HOME.CSS
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#1f2937;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+
+    position:sticky;
+    top:0;
+
+    z-index:999;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:#fff;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:#2563EB;
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+.logo i{
+
+    font-size:34px;
+
+}
+
+.search-box{
+
+    width:340px;
+
+    display:flex;
+
+    align-items:center;
+
+    background:#eef2ff;
+
+    border-radius:50px;
+
+    padding:12px 20px;
+
+}
+
+.search-box i{
+
+    color:#64748b;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    margin-left:12px;
+
+    border:none;
+
+    background:transparent;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+    min-height:70vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:linear-gradient(135deg,#2563EB,#3B82F6);
+
+    color:white;
+
+    padding:50px;
+
+}
+
+.hero-content{
+
+    max-width:750px;
+
+}
+
+.hero h1{
+
+    font-size:64px;
+
+    line-height:1.15;
+
+    margin-bottom:25px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    margin-bottom:35px;
+
+    opacity:.95;
+
+}
+
+.hero-btn{
+
+    display:inline-block;
+
+    background:white;
+
+    color:#2563EB;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.hero-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 30px rgba(0,0,0,.18);
+
+}
+
+/* ================= SECTION ================= */
+
+.services{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:90px 8%;
+
+}
+
+.heading{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.heading h2{
+
+    font-size:42px;
+
+    margin-bottom:12px;
+
+}
+
+.heading p{
+
+    color:#64748b;
+
+}
+
+/* ================= GRID ================= */
+
+.service-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+/* ================= CARD ================= */
+
+.service-card{
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+.service-icon{
+
+    width:72px;
+
+    height:72px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:32px;
+
+    margin-bottom:20px;
+
+}
+
+.service-card h3{
+
+    font-size:24px;
+
+    margin-bottom:10px;
+
+}
+
+.service-card p{
+
+    color:#64748b;
+
+}
+
+.arrow{
+
+    position:absolute;
+
+    right:25px;
+
+    bottom:20px;
+
+    color:#2563EB;
+
+    font-size:24px;
+
+    transition:.3s;
+
+}
+
+.service-card:hover .arrow{
+
+    transform:translateX(8px);
+
+}
+
+/* ================= TIPS ================= */
+
+.tips{
+
+    padding:90px 8%;
+
+    background:white;
+
+}
+
+.tips-grid{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+.tip{
+
+    background:#f8fafc;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.tip:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.tip i{
+
+    font-size:36px;
+
+    color:#2563EB;
+
+    margin-bottom:20px;
+
+}
+
+.tip h3{
+
+    margin-bottom:10px;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    background:#0f172a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+}
+
+footer h3{
+
+    font-size:28px;
+
+    margin-bottom:12px;
+
+}
+
+footer p{
+
+    margin-bottom:8px;
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:900px){
+
+nav{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.search-box{
+
+width:100%;
+
+}
+
+.hero h1{
+
+font-size:44px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.hero{
+
+min-height:55vh;
+
+padding:30px;
+
+}
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.heading h2{
+
+font-size:32px;
+
+}
+
+.logo{
+
+font-size:24px;
+
+}
+
+}
